@@ -492,4 +492,151 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+    /* ==========================================================================
+       Editorial Redesign: Scroll Reveal, Parallax, Category Tabs & Review Slider
+       ========================================================================== */
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // 1. Scroll Reveal
+    const revealEls = document.querySelectorAll('[data-reveal]');
+    if (revealEls.length > 0) {
+        if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+            revealEls.forEach(el => el.classList.add('is-visible'));
+        } else {
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+            revealEls.forEach(el => revealObserver.observe(el));
+        }
+    }
+
+    // 2. Hero Search Category Pills -> sync with #room-type-home
+    const heroCatPills = document.querySelectorAll('.cat-pill[data-room-preset]');
+    const homeRoomSelect = document.getElementById('room-type-home');
+    heroCatPills.forEach(pill => {
+        pill.addEventListener('click', () => {
+            heroCatPills.forEach(p => p.classList.remove('active'));
+            pill.classList.add('active');
+            const preset = pill.getAttribute('data-room-preset');
+            if (homeRoomSelect && preset) {
+                homeRoomSelect.value = preset;
+            }
+        });
+    });
+
+    // 3. Section 4 Category Thumbnails
+    const categoryBtns = document.querySelectorAll('.category-thumb-item');
+    const categoryTitleEl = document.getElementById('category-dynamic-title');
+    const categoryDescEl = document.getElementById('category-dynamic-desc');
+    if (categoryBtns.length > 0 && categoryTitleEl && categoryDescEl) {
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                categoryBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                categoryTitleEl.textContent = btn.getAttribute('data-title') || 'Exceptional Stays';
+                categoryDescEl.textContent = btn.getAttribute('data-desc') || '';
+            });
+        });
+    }
+
+    // 4. Section 5 Scattered Gallery Subtle Parallax (desktop only)
+    const scatterCards = document.querySelectorAll('.scatter-card[data-speed]');
+    if (scatterCards.length > 0 && !prefersReducedMotion) {
+        let ticking = false;
+        const updateParallax = () => {
+            ticking = false;
+            if (window.innerWidth <= 768) return;
+            const vh = window.innerHeight;
+            scatterCards.forEach(card => {
+                const rect = card.getBoundingClientRect();
+                const speed = parseFloat(card.getAttribute('data-speed')) || 0;
+                const progress = (rect.top + rect.height / 2 - vh / 2) / vh;
+                const offset = progress * speed * 45;
+                card.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
+            });
+        };
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                window.requestAnimationFrame(updateParallax);
+                ticking = true;
+            }
+        }, { passive: true });
+    }
+
+    // 5. Section 6 Guest Reviews Slider (real Rajav reviews only)
+    const rajavReviews = [
+        {
+            initials: 'AN',
+            name: 'azhari nzm',
+            role: 'Verified Guest [TODO: Trip Type]',
+            rating: '5.0/5',
+            quote: '"Had a wonderful stay at this beach resort! The room was very clean, comfortable, and well maintained with a beautiful atmosphere. The staff service was excellent — everyone was friendly, helpful, and professional throughout our stay. One of the best parts of the stay was the beautiful swimming pool facing the sea. Relaxing in the pool while enjoying the beach view was an unforgettable experience. Highly recommended!"',
+            photo: 'gallery-1.webp?v=3',
+            nextPhoto: 'room-jacuzzi.webp'
+        },
+        {
+            initials: 'HA',
+            name: 'HAFIZ AZHARI',
+            role: 'Verified Guest [TODO: Trip Type]',
+            rating: '5.0/5',
+            quote: '"Absolutely loved this beach resort! The rooms were clean, comfortable, and beautifully maintained. The service was excellent — the staff were very friendly, polite, and always ready to help. The location is simply amazing, right by the beach with stunning ocean views. One of the best parts of the stay was the beautiful swimming pool facing the sea. The atmosphere was peaceful and perfect for a relaxing getaway. Highly recommended"',
+            photo: 'room-jacuzzi.webp',
+            nextPhoto: 'room-beach-view.webp'
+        },
+        {
+            initials: 'AK',
+            name: 'Amith Kanniyil',
+            role: 'Verified Guest [TODO: Trip Type]',
+            rating: '5.0/5',
+            quote: '"Excellent beachside location in Cherai. Relaxing atmosphere with modern amenities. Highly rated by guests for service and views."',
+            photo: 'room-beach-view.webp',
+            nextPhoto: 'gallery-1.webp?v=3'
+        }
+    ];
+
+    let currentReviewIdx = 0;
+    const prevBtn = document.getElementById('review-prev');
+    const nextBtn = document.getElementById('review-next');
+
+    const renderReview = (idx) => {
+        const item = rajavReviews[idx];
+        if (!item) return;
+        const miniInit = document.getElementById('review-mini-initials');
+        const miniName = document.getElementById('review-mini-name');
+        const miniScore = document.getElementById('review-mini-score');
+        const mainPhoto = document.getElementById('review-main-photo');
+        const quoteEl = document.getElementById('review-quote-text');
+        const authorName = document.getElementById('review-author-name');
+        const authorRole = document.getElementById('review-author-role');
+        const ratingScore = document.getElementById('review-rating-score');
+        const nextPreview = document.getElementById('review-next-img');
+
+        if (miniInit) miniInit.textContent = item.initials;
+        if (miniName) miniName.textContent = item.name;
+        if (miniScore) miniScore.textContent = item.rating;
+        if (mainPhoto) mainPhoto.src = item.photo;
+        if (quoteEl) quoteEl.textContent = item.quote;
+        if (authorName) authorName.textContent = item.name;
+        if (authorRole) authorRole.textContent = item.role;
+        if (ratingScore) ratingScore.textContent = item.rating;
+        if (nextPreview) nextPreview.src = item.nextPhoto;
+    };
+
+    if (prevBtn && nextBtn) {
+        prevBtn.addEventListener('click', () => {
+            currentReviewIdx = (currentReviewIdx - 1 + rajavReviews.length) % rajavReviews.length;
+            renderReview(currentReviewIdx);
+        });
+        nextBtn.addEventListener('click', () => {
+            currentReviewIdx = (currentReviewIdx + 1) % rajavReviews.length;
+            renderReview(currentReviewIdx);
+        });
+    }
+
 });

@@ -8,7 +8,7 @@
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-NDZXK87R');</script>
     <!-- End Google Tag Manager -->
-    <!-- Google tag (gtag.js) - lazy loaded on user interaction for maximum performance & LLM readability -->
+    <!-- Google tag (gtag.js) - lazy loaded on user interaction -->
     <script>
       (function() {
         let scriptLoaded = false;
@@ -17,7 +17,7 @@
           scriptLoaded = true;
           const events = ['scroll', 'mousemove', 'touchstart', 'keydown'];
           events.forEach(event => window.removeEventListener(event, loadGTM));
-          
+
           const script = document.createElement('script');
           script.async = true;
           script.src = "https://www.googletagmanager.com/gtag/js?id=G-L4D20GNVNX";
@@ -41,7 +41,7 @@
     <meta name="apple-mobile-web-app-title" content="Rajav Resort">
     <meta name="google-site-verification" content="oDWYdn3Qrs1ThZ6rL2Ur4GQLd3bDcOHaJ20MxY5CoWY" />
     <meta name="description" content="Stay at Rajav Beach Resort in Cherai, Kerala — direct beach access, infinity pool, jacuzzi suites & sea-view rooms near Kochi. Book direct for best rates.">
-    
+
     <!-- Open Graph / Social -->
     <meta property="og:title" content="Rajav Beach Resort Cherai | Beachfront Stay near Kochi">
     <meta property="og:description" content="Stay at Rajav Beach Resort in Cherai, Kerala — direct beach access, infinity pool, jacuzzi suites & sea-view rooms near Kochi. Book direct for best rates.">
@@ -50,21 +50,21 @@
     <meta property="og:site_name" content="Rajav Resort">
     <meta property="og:type" content="website">
 
-    <!-- Canonical URL to prevent redirects -->
     <link rel="canonical" href="https://www.rajavbeachresort.com/">
 
     <link rel="preload" as="image" href="hero-bg-mobile.webp" media="(max-width: 768px)">
     <link rel="preload" as="image" href="hero-bg.webp" media="(min-width: 769px)">
-    <link rel="preload" href="style.css?v=7" as="style">
-    <link rel="preload" href="fonts/cormorant-700.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="preload" href="style.css?v=10" as="style">
     <link rel="preload" href="fonts/inter-400.ttf" as="font" type="font/ttf" crossorigin="anonymous">
 
-    <!-- Preconnect to speed up connections -->
+    <!-- Fonts & Styles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gloock&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="stylesheet" href="style.css?v=10">
 
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="style.css?v=7">
-    <!-- Flatpickr CSS loaded async (non-render-blocking) -->
+    <!-- Flatpickr CSS loaded async -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"></noscript>
 
@@ -105,18 +105,19 @@
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NDZXK87R"
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
-    <!-- Accessibility Skip Link -->
+
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Header & Navigation -->
+    <!-- ====================================================================
+         SECTION 1: Header & Hero + Overlapping Frosted Search Bar
+         ==================================================================== -->
     <header class="site-header" id="header">
         <div class="container header-container">
-            <a href="#" class="brand-logo" aria-label="Rajav Resort Home">
-                <svg class="brand-icon" width="28" height="28" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M12 2v20"/><path d="m4.93 4.93 14.14 14.14"/><path d="m19.07 4.93-14.14 14.14"/></svg>
-                <span>Rajav Resort</span>
+            <a href="#home" class="brand-logo" aria-label="Rajav Beach Resort Home">
+                <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M12 2v20"/><path d="m4.93 4.93 14.14 14.14"/><path d="m19.07 4.93-14.14 14.14"/></svg>
+                <span>Rajav Beach Resort</span>
             </a>
-            
+
             <button class="mobile-menu-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation menu">
                 <span class="hamburger-line"></span>
                 <span class="hamburger-line"></span>
@@ -128,408 +129,136 @@
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="/rooms">Rooms</a></li>
-                    <li><a href="#amenities">Amenities</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
                     <li><a href="#gallery">Gallery</a></li>
-                    <li><a href="#contact">Contact</a></li>
                 </ul>
-                <a href="/book-now" class="btn btn-primary nav-cta">Book Your Stay</a>
+                <div class="header-actions">
+                    <a href="#contact" class="pill-btn pill-btn-outline">Enquire</a>
+                    <a href="/book-now" class="pill-btn pill-btn-dark">Book Now</a>
+                </div>
             </nav>
         </div>
     </header>
 
     <main id="main-content">
-        <!-- Hero Section -->
-        <section id="home" class="hero-section">
-            <div class="hero-overlay"></div>
-            <div class="container hero-content">
-                <div class="subtitle-wrapper">
-                    <span class="line"></span>
-                    <span class="hero-subtitle">Welcome to Paradise</span>
-                    <span class="line"></span>
-                </div>
-                <h1 class="hero-title">Discover Coastal Luxury <br><span class="italic-text">at Rajav Resort</span></h1>
-                <div class="hero-buttons">
-                    <a href="/book-now" class="btn btn-premium btn-premium-solid" style="background-color: var(--clr-secondary); border-color: var(--clr-secondary); color: #001a33; font-weight: 700;">Book Your Beach Escape</a>
-                    <a href="/rooms" class="btn btn-premium">Explore Rooms</a>
-                </div>
+        <section id="home" class="hero-editorial">
+            <div class="hero-top-copy">
+                <h1 class="hero-title">Discover Coastal Luxury<br>at Rajav Beach Resort</h1>
+                <p class="hero-subtext">Direct beachfront access, private jacuzzi suites, and an oceanfront infinity pool on the golden sands of Cherai, Kochi.</p>
+                <a href="/rooms" class="pill-btn pill-btn-dark">Explore Rooms ↗</a>
             </div>
-            <a href="#rooms" class="scroll-down-indicator mobile-only" aria-label="Scroll down">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="12" y1="5" x2="12" y2="19"></line>
-                    <polyline points="19 12 12 19 5 12"></polyline>
-                </svg>
-            </a>
-        </section>
 
-        <!-- Availability Widget -->
-        <div class="availability-widget-wrapper">
-            <div class="container">
-                <form class="availability-widget" id="homeBookingForm" novalidate>
-                    <div class="widget-group">
-                        <label for="check-in-home">Check-in</label>
-                        <div class="input-with-icon">
-                            <input type="date" id="check-in-home" name="checkIn" placeholder="Select Date" required aria-required="true">
-                            <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-                        </div>
-                    </div>
-                    <div class="widget-group">
-                        <label for="check-out-home">Check-out</label>
-                        <div class="input-with-icon">
-                            <input type="date" id="check-out-home" name="checkOut" placeholder="Select Date" required aria-required="true">
-                            <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-                        </div>
-                    </div>
-                    <div class="widget-group">
-                        <label for="guests-home">Guests</label>
-                        <select id="guests-home" name="guests" required aria-required="true">
-                            <option value="1">1 Adult</option>
-                            <option value="2" selected>2 Adults</option>
-                            <option value="3">3 Adults</option>
-                            <option value="4">4 Adults</option>
-                        </select>
-                    </div>
-                    <div class="widget-group">
-                        <button type="submit" class="btn btn-premium btn-premium-solid widget-btn">Check Availability</button>
-                    </div>
-                </form>
-            </div>
-        </div>
-        <!-- About Section -->
-        <section id="about" class="about-section section-padding">
-            <div class="container about-container">
-                <div class="about-image-wrapper">
-                    <div class="landscape-img loading-bg">
-                        <picture>
-                            <source media="(max-width: 480px)" srcset="about-story-480w.webp">
-                            <source media="(max-width: 768px)" srcset="about-story-768w.webp">
-                            <img src="about-story.webp" alt="Rajav Resort Story" loading="lazy" width="800" height="1066">
-                        </picture>
-                    </div>
-                    <div class="experience-badge premium-badge">
-                        <div class="badge-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
-                        </div>
-                        <div class="badge-content">
-                            <span class="badge-tag">Inspired by</span>
-                            <span class="badge-title">Nature & Comfort</span>
-                        </div>
-                        <div class="badge-ring"></div>
-                    </div>
-                </div>
-                <div class="about-content">
-                    <span class="section-tag">Our Story</span>
-                    <h2 class="section-title">A Sanctuary of Elegance and Serenity</h2>
-                    <p class="section-description">Rajav Resort is a luxury coastal destination offering premium beachfront accommodation and world-class amenities along the pristine coastline. Our luxury resort combines oceanfront elegance with personalized service, featuring exquisite fine dining, and breathtaking water views. Discover why Rajav Resort is the preferred luxury beach resort for travelers seeking unforgettable coastal getaways with premium facilities and exceptional guest experiences.</p>
-                    <ul class="about-features">
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Direct Beach Access</li>
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Infinity Pool with Ocean View</li>
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Oceanfront Suites</li>
-                    </ul>
-                    <a href="#amenities" class="btn btn-secondary">View All Amenities</a>
-                </div>
-            </div>
-        </section>
+            <div class="hero-visual-stage">
+                <picture class="hero-bg-picture">
+                    <source media="(max-width: 768px)" srcset="hero-bg-mobile.webp">
+                    <img src="hero-bg.webp" alt="Sunset over the beachfront infinity pool at Rajav Beach Resort Cherai" width="1920" height="1080" fetchpriority="high">
+                </picture>
 
-        <!-- Rooms Section -->
-        <section id="rooms" class="rooms-section section-padding bg-light">
-            <div class="container">
-                <div class="section-header text-center">
-                    <span class="section-tag">Accommodations</span>
-                    <h2 class="section-title">Premium Suites & Rooms</h2>
-                    <p class="section-subtitle">Retreat to your private sanctuary designed for ultimate relaxation.</p>
-                </div>
-
-                <div class="rooms-grid">
-                    <!-- Room 1: Premium Jacuzzi Bathtub Room (FEATURED) -->
-                    <article class="room-card-featured">
-                        <div class="featured-badge">Signature Suite</div>
-                        <div class="suite-image">
-                            <img src="room-jacuzzi.webp" srcset="room-jacuzzi-400w.webp 400w, room-jacuzzi.webp 800w" sizes="(max-width: 600px) 400px, 800px" alt="Premium Jacuzzi Suite Room">
-                            <div class="suite-price">
-                                <span class="amount">₹12,000</span><span class="period">/night</span>
+                <div class="hero-search-wrapper">
+                    <form class="hero-search-glass" id="homeBookingForm" novalidate>
+                        <div class="search-bar-top">
+                            <div class="search-bar-heading">
+                                <h2>Cherai Beachfront Stays</h2>
+                                <p>Check live room availability and inquire directly via WhatsApp.</p>
+                            </div>
+                            <div class="search-category-pills" role="group" aria-label="Stay category quick filter">
+                                <button type="button" class="cat-pill active" data-room-preset="">All Stays</button>
+                                <button type="button" class="cat-pill" data-room-preset="jacuzzi">Jacuzzi Suite</button>
+                                <button type="button" class="cat-pill" data-room-preset="entire-resort">Entire Resort</button>
                             </div>
                         </div>
-                        <div class="suite-content">
-                            <h3 class="suite-title"><a href="/jacuzzi-room" style="color: inherit; text-decoration: none;">Premium Jacuzzi Bathtub Room</a></h3>
-                            <p class="suite-desc">The ultimate luxury experience featuring a private jacuzzi, stunning beach views, and exclusive access.</p>
-                            <ul class="suite-features">
-                                <li><span>🛁</span> Jacuzzi Bathtub</li>
-                                <li><span>🏊</span> Infinity Pool Access</li>
-                                <li><span>🍳</span> Complimentary Breakfast</li>
-                                <li><span>🌊</span> Premium Beach View</li>
-                                <li><span>🏖️</span> Direct Beach Access</li>
-                            </ul>
-                            <a href="/book-now?roomType=Premium+Jacuzzi+Bathtub+Room" class="suite-book-btn">Book Now</a>
-                        </div>
-                    </article>
 
-                    <!-- Room 2: Premium Beach View Room -->
-                    <article class="room-card">
-                        <div class="room-img loading-bg">
-                            <img src="room-beach-view.webp" srcset="room-beach-view-400w.webp 400w, room-beach-view.webp 800w" sizes="(max-width: 600px) 400px, 800px" alt="Premium Beach View Room" loading="lazy">
-                            <div class="room-price">
-                                <span class="amount">₹10,000</span><span class="period">/night</span>
-                            </div>
-                        </div>
-                        <div class="room-content">
-                            <h3 class="room-title"><a href="/rooms#beach-view-room" style="color: inherit; text-decoration: none;">Premium Beach View Room</a></h3>
-                            <p class="room-desc">Wake up to the sound of waves in our premium room designed for ocean lovers.</p>
-                            <ul class="room-features">
-                                <li><span>🌊</span> Panoramic Beach View</li>
-                                <li><span>🏊</span> Infinity Pool Access</li>
-                                <li><span>🍳</span> Complimentary Breakfast</li>
-                                <li><span>🏖️</span> Direct Beach Access</li>
-                            </ul>
-                            <a href="/book-now?roomType=Premium+Beach+View+Room" class="btn btn-outline btn-block">Book Now</a>
-                        </div>
-                    </article>
-
-                    <!-- Room 3: Medium Balcony Room -->
-                    <article class="room-card">
-                        <div class="room-img loading-bg">
-                            <img src="room-balcony.webp" srcset="room-balcony-400w.webp 400w, room-balcony.webp 800w" sizes="(max-width: 600px) 400px, 800px" alt="Medium Balcony Room" loading="lazy">
-                            <div class="room-price">
-                                <span class="amount">₹5,000</span><span class="period">/night</span>
-                            </div>
-                        </div>
-                        <div class="room-content">
-                            <h3 class="room-title"><a href="/rooms#medium-balcony-room" style="color: inherit; text-decoration: none;">Medium Balcony Room</a></h3>
-                            <p class="room-desc">A perfect balance of comfort and view, featuring a private balcony overlooking the scenic streetscape.</p>
-                            <ul class="room-features">
-                                <li><span>🌇</span> Street View Balcony</li>
-                                <li><span>🏊</span> Infinity Pool Access</li>
-                                <li><span>🏖️</span> Direct Beach Access</li>
-                                <li><span>🛏️</span> Queen Sized Bed</li>
-                            </ul>
-                            <a href="/book-now?roomType=Medium+Balcony+Room" class="btn btn-outline btn-block">Book Now</a>
-                        </div>
-                    </article>
-
-                    <!-- Room 4: Economy Room -->
-                    <article class="room-card">
-                        <div class="room-img loading-bg">
-                            <img src="room-economy.webp" srcset="room-economy-400w.webp 400w, room-economy.webp 800w" sizes="(max-width: 600px) 400px, 800px" alt="Economy Room" loading="lazy">
-                            <div class="room-price">
-                                <span class="amount">₹3,000</span><span class="period">/night</span>
-                            </div>
-                        </div>
-                        <div class="room-content">
-                            <h3 class="room-title"><a href="/rooms#economy-room" style="color: inherit; text-decoration: none;">Economy Room</a></h3>
-                            <p class="room-desc">Budget-friendly comfort without compromising on resort experiences.</p>
-                            <ul class="room-features">
-                                <li><span>🛏️</span> Cozy Non-Balcony Room</li>
-                                <li><span>🏊</span> Infinity Pool Access</li>
-                                <li><span>🏖️</span> Direct Beach Access</li>
-                                <li><span>📶</span> Free High-speed WiFi</li>
-                            </ul>
-                            <a href="/book-now?roomType=Economy+Room" class="btn btn-outline btn-block">Book Now</a>
-                        </div>
-                    </article>
-
-                    <!-- Room 5: Entire Resort Booking (EXCLUSIVE) -->
-                    <article class="room-card-featured entire-resort-card" style="margin-top: 2rem; grid-column: 1 / -1;">
-                        <div class="featured-badge" style="background: linear-gradient(135deg, #d4af37, #aa7c11); color: #fff;">Exclusive Experience</div>
-                        <div class="suite-image">
-                            <picture>
-                                <source media="(max-width: 480px)" srcset="room-jacuzzi-400w.webp">
-                                <img src="room-jacuzzi.webp" alt="Entire Rajav Resort Booking with private infinity pool and sea view" width="1024" height="1024">
-                            </picture>
-                            <div class="suite-price">
-                                <span class="amount">₹50,000</span><span class="period">/night</span>
-                            </div>
-                        </div>
-                        <div class="suite-content">
-                            <h3 class="suite-title"><a href="/entire-resort-booking" style="color: inherit; text-decoration: none;">Entire Resort Booking</a></h3>
-                            <p class="suite-desc">Book the entire Rajav Resort exclusively for your private gathering, event, or ultimate family getaway. Enjoy complete, private access to all suites, rooms, amenities, and the beachfront infinity pool with zero external guests.</p>
-                            <ul class="suite-features" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
-                                <li><span>🏰</span> Complete Private Resort Access</li>
-                                <li><span>🛏️</span> All Premium Suites & Rooms Included</li>
-                                <li><span>🏊</span> Private beachfront Infinity Pool</li>
-                                <li><span>🏖️</span> Exclusive Beach Frontage</li>
-                                <li><span>👨‍🍳</span> Dedicated Culinary & Service Staff</li>
-                                <li><span>🛡️</span> 100% Privacy & Security</li>
-                            </ul>
-                            <a href="/book-now?roomType=Entire+Resort+Booking" class="suite-book-btn" style="background: linear-gradient(135deg, #d4af37, #aa7c11);">Book Entire Resort</a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Amenities Section -->
-        <section id="amenities" class="amenities-section section-padding">
-            <div class="container">
-                <div class="section-header text-center">
-                    <span class="section-tag">Facilities</span>
-                    <h2 class="section-title">Infinity Pool & Direct Beach Access</h2>
-                    <p class="section-subtitle">Experience our signature infinity pool and direct beach access at Cherai's premium resort.</p>
-                </div>
-
-                <div class="amenities-grid">
-                <div class="amenities-grid">
-                    <div class="amenity-card">
-                        <div class="amenity-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 6C2 6 5 4 12 4C19 4 22 6 22 6M2 12C2 12 5 10 12 10C19 10 22 12 22 12M2 18C2 18 5 16 12 16C19 16 22 18 22 18"/></svg>
-                        </div>
-                        <h3 class="amenity-title">Direct Beach Access</h3>
-                        <p class="amenity-desc">Enjoy exclusive Cherai Beach frontage with direct access and complimentary beach loungers for our guests.</p>
-                    </div>
-                    <div class="amenity-card">
-                        <div class="amenity-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3V4M12 20V21M21 12H20M4 12H3M18.36 5.64L17.65 6.35M6.35 17.65L5.64 18.36M18.36 18.36L17.65 17.65M6.35 6.35L5.64 5.64M16 12C16 14.2091 14.2091 16 12 16C9.79086 16 8 14.2091 8 12C8 9.79086 9.79086 8 12 8C14.2091 8 16 9.79086 16 12Z"/></svg>
-                        </div>
-                        <h3 class="amenity-title">Sunrise & Sunset Views</h3>
-                        <p class="amenity-desc">Experience breathtaking panoramic views of the horizon directly from your private room balcony.</p>
-                    </div>
-                    <div class="amenity-card">
-                        <div class="amenity-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12C2 12 5 9 12 9C19 9 22 12 22 12M2 17C2 17 5 14 12 14C19 14 22 17 22 17M7 4L17 4M10 4V7M14 4V7"/></svg>
-                        </div>
-                        <h3 class="amenity-title">Beachfront Pool</h3>
-                        <p class="amenity-desc">Our stunning pool is located right next to the beach, offering easy access to both the sand and the water.</p>
-                    </div>
-                    <div class="amenity-card">
-                        <div class="amenity-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21M16 3.13C16.8604 3.35031 17.6391 3.84451 18.2215 4.53443C18.8039 5.22435 19.1627 6.07662 19.2447 6.98139C19.3267 7.88616 19.1283 8.7997 18.679 9.58788C18.2298 10.3761 17.5511 11.0024 16.73 11.38M11 7C11 9.20914 9.20914 11 7 11C4.79086 11 3 9.20914 3 7C3 4.79086 4.79086 3 7 3C9.20914 3 11 4.79086 11 7Z"/></svg>
-                        </div>
-                        <h3 class="amenity-title">Event & Party Hall</h3>
-                        <p class="amenity-desc">The perfect venue for your events, weddings, and celebrations with professional catering and support.</p>
-                    </div>
-                    <div class="amenity-card">
-                        <div class="amenity-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8H20C21.1046 8 22 8.89543 22 10V12C22 13.1046 21.1046 14 20 14H18M2 14H18V18C18 19.1046 17.1046 20 16 20H4C2.89543 20 2 19.1046 2 18V14ZM2 8H18V11H2V8ZM5 4H15V8H5V4Z"/></svg>
-                        </div>
-                        <h3 class="amenity-title">Complimentary Breakfast</h3>
-                        <p class="amenity-desc">Start your day right with a fresh, delicious breakfast included daily with your stay.</p>
-                    </div>
-                    <div class="amenity-card">
-                        <div class="amenity-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 11V6C18 4.89543 17.1046 4 16 4H8C6.89543 4 6 4.89543 6 6V11M2 11H22V13C22 17.4183 18.4183 21 14 21H10C5.58172 21 2 17.4183 2 13V11ZM12 4V2M8 4V2M16 4V2"/></svg>
-                        </div>
-                        <h3 class="amenity-title">Beachside Café</h3>
-                        <p class="amenity-desc">Savor tropical drinks, fresh coffee, and light snacks at our vibrant café right on the water's edge.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Booking Section -->
-        <section id="booking" class="booking-section section-padding bg-primary text-white">
-            <div class="container booking-container">
-                <div class="booking-content">
-                    <h2 class="section-title text-white">Reserve Your Stay</h2>
-                    <p class="section-description text-white-80">Book directly with us for the best rates, complimentary upgrades (subject to availability), and flexible cancellation policies.</p>
-                </div>
-                <div class="booking-form-wrapper">
-                    <form class="booking-form" id="mainBookingForm" novalidate>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="check-in">Check-in Date</label>
-                                <div class="input-with-icon">
-                                    <input type="date" id="check-in" name="check-in" placeholder="Check-in Date" required aria-required="true">
-                                    <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                        <div class="search-fields-row">
+                            <div class="search-field">
+                                <label>Destination</label>
+                                <div class="search-input-wrap">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                    <input type="text" value="Cherai Beach, Kochi" readonly aria-label="Destination">
                                 </div>
-                                <span class="error-msg" aria-live="polite"></span>
                             </div>
-                            <div class="form-group">
-                                <label for="check-out">Check-out Date</label>
-                                <div class="input-with-icon">
-                                    <input type="date" id="check-out" name="check-out" placeholder="Check-out Date" required aria-required="true">
-                                    <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+
+                            <div class="search-field">
+                                <label for="check-in-home">Check-in</label>
+                                <div class="search-input-wrap">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                                    <input type="date" id="check-in-home" name="checkIn" placeholder="Select Date" required aria-required="true">
                                 </div>
-                                <span class="error-msg" aria-live="polite"></span>
+                            </div>
+
+                            <div class="search-field">
+                                <label for="check-out-home">Check-out</label>
+                                <div class="search-input-wrap">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                                    <input type="date" id="check-out-home" name="checkOut" placeholder="Select Date" required aria-required="true">
+                                </div>
+                            </div>
+
+                            <div class="search-field">
+                                <label for="guests-home">Guests</label>
+                                <div class="search-input-wrap">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                                    <select id="guests-home" name="guests" required aria-required="true">
+                                        <option value="1">1 Adult</option>
+                                        <option value="2" selected>2 Adults</option>
+                                        <option value="3">3 Adults</option>
+                                        <option value="4">4 Adults</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="search-field">
+                                <label for="room-type-home">Rooms</label>
+                                <div class="search-input-wrap">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7v11m0-4h18m0 4v-8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2"/><path d="M7 10V7a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v3"/></svg>
+                                    <select id="room-type-home" name="roomType" required aria-required="true">
+                                        <option value="" disabled selected>Select Room</option>
+                                        <option value="jacuzzi">Jacuzzi Suite (₹12,000)</option>
+                                        <option value="beach-view">Beach View (₹10,000)</option>
+                                        <option value="medium-balcony">Balcony Room (₹5,000)</option>
+                                        <option value="economy">Economy Room (₹3,000)</option>
+                                        <option value="entire-resort">Entire Resort (₹50,000)</option>
+                                    </select>
+                                </div>
                             </div>
                         </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="guests">Guests</label>
-                                <select id="guests" name="guests" required aria-required="true">
-                                    <option value="" disabled selected>Select Guests</option>
-                                    <option value="1">1 Adult</option>
-                                    <option value="2">2 Adults</option>
-                                    <option value="3">2 Adults, 1 Child</option>
-                                    <option value="4">2 Adults, 2 Children</option>
-                                </select>
-                                <span class="error-msg" aria-live="polite"></span>
-                            </div>
-                            <div class="form-group">
-                                <label for="room-type">Room Type</label>
-                                <select id="room-type" name="room-type" required aria-required="true">
-                                    <option value="" disabled selected>Select Room</option>
-                                    <option value="jacuzzi">Premium Jacuzzi Bathtub Room</option>
-                                    <option value="beach-view">Premium Beach View Room</option>
-                                    <option value="medium-balcony">Medium Balcony Room</option>
-                                    <option value="economy">Economy Room</option>
-                                    <option value="entire-resort">Entire Resort Booking</option>
-                                </select>
-                                <span class="error-msg" aria-live="polite"></span>
-                            </div>
-                        </div>
-                        <button type="submit" class="btn btn-secondary btn-block btn-large">Check Availability</button>
+
+                        <button type="submit" class="pill-btn pill-btn-cream search-submit-btn">Check Availability</button>
                     </form>
                 </div>
             </div>
         </section>
 
-        <!-- Testimonials -->
-        <section id="testimonials" class="testimonials-section section-padding bg-light">
+        <!-- ====================================================================
+             SECTION 2: Big Uppercase Statement + Discover / Relax / Stay Collage
+             ==================================================================== -->
+        <section class="statement-section" data-reveal>
             <div class="container">
-                <div class="section-header text-center">
-                    <span class="section-tag">Reviews</span>
-                    <h2 class="section-title">Guest Experiences</h2>
-                </div>
-                <div class="testimonials-grid">
-                    <div class="testimonial-card">
-                        <div class="testimonial-header">
-                            <div class="stars" role="img" aria-label="5 out of 5 stars">
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
-                            </div>
-                        </div>
-                        <p class="testimonial-text">"Had a wonderful stay at this beach resort! The room was very clean, comfortable, and well maintained with a beautiful atmosphere. The staff service was excellent — everyone was friendly, helpful, and professional throughout our stay. One of the best parts of the stay was the beautiful swimming pool facing the sea. Relaxing in the pool while enjoying the beach view was an unforgettable experience. Highly recommended!"</p>
-                        <div class="guest-info">
-                            <div class="guest-avatar">AN</div>
-                            <div>
-                                <span class="guest-name">azhari nzm</span>
-                            </div>
-                        </div>
+                <h2 class="big-statement">NOT JUST A STAY. A COASTAL SANCTUARY.</h2>
+                <p class="statement-subtext">Step straight from our oceanfront infinity pool onto Cherai Beach — private suites, warm Kerala hospitality, and unhurried sunsets near Kochi.</p>
+
+                <div class="discover-grid">
+                    <div>
+                        <h2 class="discover-stack-title">Discover.<br>Relax.<br>Stay.</h2>
                     </div>
-                    <div class="testimonial-card">
-                        <div class="testimonial-header">
-                            <div class="stars" role="img" aria-label="5 out of 5 stars">
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
+
+                    <div class="discover-collage-area">
+                        <div class="collage-grid">
+                            <div class="img-zoom-wrap collage-main">
+                                <img src="room-jacuzzi.webp" srcset="room-jacuzzi-400w.webp 400w, room-jacuzzi.webp 800w" sizes="(max-width: 600px) 400px, 600px" alt="Premium Jacuzzi Bathtub Room at Rajav Beach Resort" loading="lazy">
                             </div>
-                        </div>
-                        <p class="testimonial-text">"Absolutely loved this beach resort! The rooms were clean, comfortable, and beautifully maintained. The service was excellent — the staff were very friendly, polite, and always ready to help. The location is simply amazing, right by the beach with stunning ocean views. One of the best parts of the stay was the beautiful swimming pool facing the sea. Relaxing in the pool while enjoying the beach view was an unforgettable experience. The atmosphere was peaceful and perfect for a relaxing getaway. Highly recommended"</p>
-                        <div class="guest-info">
-                            <div class="guest-avatar">HA</div>
-                            <div>
-                                <span class="guest-name">HAFIZ AZHARI</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="testimonial-card">
-                        <div class="testimonial-header">
-                            <div class="stars" role="img" aria-label="5 out of 5 stars">
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
-                            </div>
-                        </div>
-                        <p class="testimonial-text">"Excellent beachside location in Cherai<br>Relaxing atmosphere with modern amenities<br>Highly rated by guests for service and views"</p>
-                        <div class="guest-info">
-                            <div class="guest-avatar">AK</div>
-                            <div>
-                                <span class="guest-name">Amith Kanniyil</span>
+                            <div class="collage-right-col">
+                                <div class="collage-side">
+                                    <div class="img-zoom-wrap">
+                                        <img src="room-beach-view.webp" srcset="room-beach-view-400w.webp 400w, room-beach-view.webp 800w" sizes="(max-width: 600px) 400px, 400px" alt="Premium Beach View Room overlooking Arabian Sea" loading="lazy">
+                                    </div>
+                                    <div class="img-zoom-wrap">
+                                        <img src="gallery-1.webp?v=3" alt="Cherai Beach view from the infinity pool deck" loading="lazy">
+                                    </div>
+                                </div>
+                                <div class="discover-copy-row">
+                                    <p>From romantic jacuzzi suites to an exclusive 5-room resort buyout, every stay includes direct beach access and infinity pool privileges.</p>
+                                    <a href="/rooms" class="pill-btn pill-btn-outline">Explore Rooms ↗</a>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -537,62 +266,369 @@
             </div>
         </section>
 
-        <!-- Gallery Section -->
-        <section id="gallery" class="gallery-section section-padding">
+        <div class="container"><div class="hairline-divider"></div></div>
+
+        <!-- ====================================================================
+             SECTION 3: About (Image Left, Large Serif Headline Right)
+             ==================================================================== -->
+        <section id="about" class="about-editorial" data-reveal>
             <div class="container">
-                <div class="section-header text-center">
-                    <span class="section-tag">Gallery</span>
-                    <h2 class="section-title">A Glimpse of Paradise</h2>
-                    <p class="section-subtitle">Explore the stunning beauty of Rajav Resort through our curated gallery.</p>
-                </div>
-                <div class="gallery-grid">
-                    <div class="gallery-item"><img src="gallery-1.webp?v=3" alt="Cherai Beach View from Pool" class="pool-img" loading="lazy"></div>
-                    <div class="gallery-item"><img src="gallery-4.webp?v=1" alt="Resort Room Setup" loading="lazy"></div>
-                    <div class="gallery-item"><img src="gallery-3.webp?v=1" alt="Luxury Bathroom Jacuzzi" loading="lazy"></div>
-                    <div class="gallery-item"><img src="gallery-2.webp?v=1" alt="Room Interior" loading="lazy"></div>
-                    <div class="gallery-item"><img src="gallery-5.webp?v=1" alt="In-Room Amenities" loading="lazy"></div>
-                    <div class="gallery-item"><img src="room-jacuzzi.webp?v=1" srcset="room-jacuzzi-400w.webp 400w, room-jacuzzi.webp 800w" sizes="(max-width: 600px) 400px, 800px" alt="Signature Jacuzzi Suite" loading="lazy"></div>
-                    <div class="gallery-item"><img src="room-beach-view.webp?v=1" srcset="room-beach-view-400w.webp 400w, room-beach-view.webp 800w" sizes="(max-width: 600px) 400px, 800px" alt="Premium Beach View Room" loading="lazy"></div>
-                    <div class="gallery-item"><img src="room-balcony.webp?v=1" srcset="room-balcony-400w.webp 400w, room-balcony.webp 800w" sizes="(max-width: 600px) 400px, 800px" alt="Medium Balcony Room" loading="lazy"></div>
+                <div class="about-split">
+                    <div class="img-zoom-wrap about-photo-box">
+                        <picture>
+                            <source media="(max-width: 480px)" srcset="about-story-480w.webp">
+                            <source media="(max-width: 768px)" srcset="about-story-768w.webp">
+                            <img src="about-story.webp" alt="Rajav Beach Resort coastal architecture and serene atmosphere" loading="lazy" width="800" height="1066">
+                        </picture>
+                    </div>
+
+                    <div class="about-text-col">
+                        <span class="eyebrow">About Us</span>
+                        <h2 class="about-headline">A Sanctuary<br>of Elegance<br>and Serenity</h2>
+                        <p class="about-body">Rajav Beach Resort in Cherai, near Kochi, pairs direct Arabian Sea frontage with private jacuzzi suites, an infinity pool, and warm Kerala hospitality.</p>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- FAQ Section -->
-        <section id="faq" class="faq-section section-padding bg-light">
+        <div class="container"><div class="hairline-divider"></div></div>
+
+        <!-- ====================================================================
+             SECTION 4: Stats over Soft Photo + Circular Category Thumbnails
+             ==================================================================== -->
+        <section id="amenities" class="stats-categories-section" data-reveal>
             <div class="container">
-                <div class="section-header text-center">
-                    <span class="section-tag">Information</span>
-                    <h2 class="section-title">Frequently Asked Questions</h2>
-                    <p class="section-subtitle">Everything you need to know about your luxury stay at Rajav Resort.</p>
+                <div class="stats-categories-grid">
+                    <div class="stats-photo-card">
+                        <img src="room-beach-view.webp" alt="Oceanfront view from Rajav Beach Resort Cherai" loading="lazy">
+                        <div class="stats-photo-overlay">
+                            <div class="stat-item">
+                                <span class="stat-value">500+</span>
+                                <span class="stat-label">Happy Guests</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">4</span>
+                                <span class="stat-label">Room Categories</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">Direct</span>
+                                <span class="stat-label">Beach Access</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="categories-panel">
+                        <div class="category-thumbs-row" role="tablist" aria-label="Resort experiences">
+                            <button type="button" class="category-thumb-item active" data-title="Exceptional Stays" data-desc="Five thoughtfully appointed rooms and suites — from cozy Economy rooms to our signature Jacuzzi Suite and full-resort buyouts.">
+                                <div class="category-circle"><img src="room-jacuzzi-400w.webp" alt="Rooms at Rajav Beach Resort" loading="lazy"></div>
+                                <span>Rooms</span>
+                            </button>
+                            <button type="button" class="category-thumb-item" data-title="Beachside Dining" data-desc="Start your morning with complimentary breakfast and unwind with fresh coffee and coastal snacks at our beachside café.">
+                                <div class="category-circle"><img src="gallery-5.webp?v=1" alt="Dining and in-room amenities" loading="lazy"></div>
+                                <span>Dining</span>
+                            </button>
+                            <button type="button" class="category-thumb-item" data-title="Direct Beach Access" data-desc="Walk straight from our infinity pool deck onto the clean sands of Cherai Beach with complimentary loungers and no road crossings.">
+                                <div class="category-circle"><img src="gallery-1.webp?v=3" alt="Direct Cherai Beach access" loading="lazy"></div>
+                                <span>Beach</span>
+                            </button>
+                            <button type="button" class="category-thumb-item" data-title="Pool &amp; Sunset Views" data-desc="Swim in our beachfront infinity pool overlooking the Arabian Sea and watch panoramic Kerala sunsets from your balcony.">
+                                <div class="category-circle"><img src="room-beach-view-400w.webp" alt="Beachfront pool and sunset views" loading="lazy"></div>
+                                <span>Activities</span>
+                            </button>
+                            <button type="button" class="category-thumb-item" data-title="Private Events" data-desc="Host intimate weddings, family reunions, or corporate retreats with our Event &amp; Party Hall or exclusive Entire Resort Booking.">
+                                <div class="category-circle"><img src="gallery-4.webp?v=1" alt="Private events and resort buyouts" loading="lazy"></div>
+                                <span>Events</span>
+                            </button>
+                        </div>
+
+                        <div class="categories-copy">
+                            <h2 id="category-dynamic-title">Exceptional Stays</h2>
+                            <p id="category-dynamic-desc">Five thoughtfully appointed rooms and suites — from cozy Economy rooms to our signature Jacuzzi Suite and full-resort buyouts.</p>
+                        </div>
+                    </div>
                 </div>
-                
+            </div>
+        </section>
+
+        <div class="container"><div class="hairline-divider"></div></div>
+
+        <!-- Dedicated Section: Four Room Types -->
+        <section id="rooms" class="section-padding" data-reveal>
+            <div class="container">
+                <div class="section-header-split" style="margin-bottom: 2rem;">
+                    <div>
+                        <span class="eyebrow">Accommodations</span>
+                        <h2>Our Four Room Types</h2>
+                    </div>
+                    <a href="/rooms" class="pill-btn pill-btn-outline">Compare All Rooms ↗</a>
+                </div>
+                <div class="four-rooms-grid" style="margin-top: 0;">
+                    <article class="room-highlight-card">
+                        <div class="room-highlight-media">
+                            <img src="room-jacuzzi-400w.webp" alt="Premium Jacuzzi Bathtub Room" loading="lazy">
+                            <span class="price-pill-badge">₹12,000 / night</span>
+                        </div>
+                        <div class="room-highlight-body">
+                            <span class="eyebrow" style="margin-bottom:0.15rem;">Signature Suite</span>
+                            <h3><a href="/jacuzzi-room">Premium Jacuzzi Bathtub Room</a></h3>
+                            <p>Private warm-water jacuzzi, Arabian Sea view, breakfast &amp; pool access.</p>
+                            <div class="room-highlight-footer">
+                                <a href="/jacuzzi-room">Details →</a>
+                                <a href="/book-now?roomType=Premium+Jacuzzi+Bathtub+Room" class="pill-btn pill-btn-dark" style="padding:0.45rem 0.95rem;font-size:0.75rem;">Book</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="room-highlight-card">
+                        <div class="room-highlight-media">
+                            <img src="room-beach-view-400w.webp" alt="Premium Beach View Room" loading="lazy">
+                            <span class="price-pill-badge">₹10,000 / night</span>
+                        </div>
+                        <div class="room-highlight-body">
+                            <span class="eyebrow" style="margin-bottom:0.15rem;">Oceanfront</span>
+                            <h3><a href="/rooms#beach-view-room">Premium Beach View Room</a></h3>
+                            <p>Panoramic Arabian Sea views, complimentary breakfast &amp; direct beach access.</p>
+                            <div class="room-highlight-footer">
+                                <a href="/rooms#beach-view-room">Details →</a>
+                                <a href="/book-now?roomType=Premium+Beach+View+Room" class="pill-btn pill-btn-dark" style="padding:0.45rem 0.95rem;font-size:0.75rem;">Book</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="room-highlight-card">
+                        <div class="room-highlight-media">
+                            <img src="room-balcony-400w.webp" alt="Medium Balcony Room" loading="lazy">
+                            <span class="price-pill-badge">₹5,000 / night</span>
+                        </div>
+                        <div class="room-highlight-body">
+                            <span class="eyebrow" style="margin-bottom:0.15rem;">Private Balcony</span>
+                            <h3><a href="/rooms#medium-balcony-room">Medium Balcony Room</a></h3>
+                            <p>Street-view private balcony, queen bed, infinity pool &amp; beach entry.</p>
+                            <div class="room-highlight-footer">
+                                <a href="/rooms#medium-balcony-room">Details →</a>
+                                <a href="/book-now?roomType=Medium+Balcony+Room" class="pill-btn pill-btn-dark" style="padding:0.45rem 0.95rem;font-size:0.75rem;">Book</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="room-highlight-card">
+                        <div class="room-highlight-media">
+                            <img src="room-economy-400w.webp" alt="Economy Room" loading="lazy">
+                            <span class="price-pill-badge">₹3,000 / night</span>
+                        </div>
+                        <div class="room-highlight-body">
+                            <span class="eyebrow" style="margin-bottom:0.15rem;">Smart Value</span>
+                            <h3><a href="/rooms#economy-room">Economy Room</a></h3>
+                            <p>Cozy coastal comfort with high-speed WiFi, infinity pool &amp; beach access.</p>
+                            <div class="room-highlight-footer">
+                                <a href="/rooms#economy-room">Details →</a>
+                                <a href="/book-now?roomType=Economy+Room" class="pill-btn pill-btn-dark" style="padding:0.45rem 0.95rem;font-size:0.75rem;">Book</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <div class="container"><div class="hairline-divider"></div></div>
+
+        <!-- Facilities Section (Below Rooms) -->
+        <section id="facilities" class="facilities-editorial" data-reveal>
+            <div class="container">
+                <div class="facilities-header">
+                    <span class="eyebrow">Facilities</span>
+                    <h2>Infinity Pool &amp; Direct Beach Access</h2>
+                    <p>Experience our signature infinity pool and direct beach access at Cherai's premium resort.</p>
+                </div>
+
+                <div class="facilities-grid">
+                    <div class="facility-card">
+                        <div class="facility-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 6C2 6 5 4 12 4C19 4 22 6 22 6M2 12C2 12 5 10 12 10C19 10 22 12 22 12M2 18C2 18 5 16 12 16C19 16 22 18 22 18"/></svg>
+                        </div>
+                        <h3>Direct Beach Access</h3>
+                        <p>Enjoy exclusive Cherai Beach frontage with direct access and complimentary beach loungers for our guests.</p>
+                    </div>
+
+                    <div class="facility-card">
+                        <div class="facility-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3V4M12 20V21M21 12H20M4 12H3M18.36 5.64L17.65 6.35M6.35 17.65L5.64 18.36M18.36 18.36L17.65 17.65M6.35 6.35L5.64 5.64M16 12C16 14.2091 14.2091 16 12 16C9.79086 16 8 14.2091 8 12C8 9.79086 9.79086 8 12 8C14.2091 8 16 9.79086 16 12Z"/></svg>
+                        </div>
+                        <h3>Sunrise &amp; Sunset Views</h3>
+                        <p>Experience breathtaking panoramic views of the horizon directly from your private room balcony.</p>
+                    </div>
+
+                    <div class="facility-card">
+                        <div class="facility-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12C2 12 5 9 12 9C19 9 22 12 22 12M2 17C2 17 5 14 12 14C19 14 22 17 22 17M7 4L17 4M10 4V7M14 4V7"/></svg>
+                        </div>
+                        <h3>Beachfront Pool</h3>
+                        <p>Our stunning pool is located right next to the beach, offering easy access to both the sand and the water.</p>
+                    </div>
+
+                    <div class="facility-card">
+                        <div class="facility-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21M16 3.13C16.8604 3.35031 17.6391 3.84451 18.2215 4.53443C18.8039 5.22435 19.1627 6.07662 19.2447 6.98139C19.3267 7.88616 19.1283 8.7997 18.679 9.58788C18.2298 10.3761 17.5511 11.0024 16.73 11.38M11 7C11 9.20914 9.20914 11 7 11C4.79086 11 3 9.20914 3 7C3 4.79086 4.79086 3 7 3C9.20914 3 11 4.79086 11 7Z"/></svg>
+                        </div>
+                        <h3>Event &amp; Party Hall</h3>
+                        <p>The perfect venue for your events, weddings, and celebrations with professional catering and support.</p>
+                    </div>
+
+                    <div class="facility-card">
+                        <div class="facility-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 8H20C21.1046 8 22 8.89543 22 10V12C22 13.1046 21.1046 14 20 14H18M2 14H18V18C18 19.1046 17.1046 20 16 20H4C2.89543 20 2 19.1046 2 18V14ZM2 8H18V11H2V8ZM5 4H15V8H5V4Z"/></svg>
+                        </div>
+                        <h3>Complimentary Breakfast</h3>
+                        <p>Start your day right with a fresh, delicious breakfast included daily with your stay.</p>
+                    </div>
+
+                    <div class="facility-card">
+                        <div class="facility-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 11V6C18 4.89543 17.1046 4 16 4H8C6.89543 4 6 4.89543 6 6V11M2 11H22V13C22 17.4183 18.4183 21 14 21H10C5.58172 21 2 17.4183 2 13V11ZM12 4V2M8 4V2M16 4V2"/></svg>
+                        </div>
+                        <h3>Beachside Café</h3>
+                        <p>Savor tropical drinks, fresh coffee, and light snacks at our vibrant café right on the water's edge.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container"><div class="hairline-divider"></div></div>
+
+        <!-- ====================================================================
+             SECTION 5: Scattered Gallery with Subtle Parallax
+             ==================================================================== -->
+        <section id="gallery" class="gallery-editorial" data-reveal>
+            <div class="container">
+                <div class="gallery-stage">
+                    <div class="scatter-card scatter-1" data-speed="-0.6">
+                        <img src="gallery-1.webp?v=3" alt="Cherai Beach view from the infinity pool" loading="lazy">
+                    </div>
+                    <div class="scatter-card scatter-2" data-speed="0.5">
+                        <img src="gallery-3.webp?v=1" alt="Luxury bathroom jacuzzi at Rajav Beach Resort" loading="lazy">
+                    </div>
+
+                    <div class="gallery-center-text">
+                        <span class="eyebrow">Our Collection</span>
+                        <h2>A Glimpse of Cherai Paradise</h2>
+                    </div>
+
+                    <p class="gallery-bottom-caption">Explore our beachfront infinity pool, private jacuzzi suites, and sun-drenched coastal interiors.</p>
+
+                    <div class="scatter-card scatter-3" data-speed="-0.4">
+                        <img src="gallery-2.webp?v=1" alt="Warm wooden room interior at Rajav Beach Resort" loading="lazy">
+                    </div>
+                    <div class="scatter-card scatter-4" data-speed="0.65">
+                        <img src="gallery-4.webp?v=1" alt="Rajav Beach Resort room setup" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container"><div class="hairline-divider"></div></div>
+
+        <!-- ====================================================================
+             SECTION 6: Guest Reviews (Inline Image Pills + Slider)
+             ==================================================================== -->
+        <section id="testimonials" class="reviews-editorial" data-reveal>
+            <div class="container">
+                <div class="reviews-intro">
+                    <span class="eyebrow">What Our Guests Say</span>
+                    <h2 class="reviews-headline">
+                        A stay can change the
+                        <img src="gallery-1.webp?v=3" alt="Cherai Beachfront Pool" class="inline-pill-img" loading="lazy">
+                        way you experience
+                        <span class="inline-avatar-group">
+                            <img src="room-jacuzzi-400w.webp" alt="Jacuzzi Suite" loading="lazy">
+                            <img src="room-beach-view-400w.webp" alt="Beach View Room" loading="lazy">
+                            <img src="room-balcony-400w.webp" alt="Balcony Room" loading="lazy">
+                        </span>
+                        Cherai Beach.
+                    </h2>
+                </div>
+
+                <div class="reviews-slider-grid">
+                    <div class="review-mini-card">
+                        <div class="review-mini-top">
+                            <div style="display:flex;align-items:center;gap:0.6rem;">
+                                <span class="reviewer-initials" id="review-mini-initials">AN</span>
+                                <div>
+                                    <div id="review-mini-name" style="font-weight:600;font-size:0.88rem;">azhari nzm</div>
+                                    <div style="font-size:0.74rem;color:var(--clr-muted);">Google Review</div>
+                                </div>
+                            </div>
+                            <span id="review-mini-score" style="font-weight:600;font-size:0.85rem;">5.0/5</span>
+                        </div>
+                        <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    </div>
+
+                    <div class="review-featured-photo">
+                        <img id="review-main-photo" src="gallery-1.webp?v=3" alt="Guest experience at Rajav Beach Resort Cherai" loading="lazy">
+                    </div>
+
+                    <div class="review-quote-col">
+                        <p class="review-quote-text" id="review-quote-text">"Had a wonderful stay at this beach resort! The room was very clean, comfortable, and well maintained with a beautiful atmosphere. The staff service was excellent — everyone was friendly, helpful, and professional throughout our stay. One of the best parts of the stay was the beautiful swimming pool facing the sea. Relaxing in the pool while enjoying the beach view was an unforgettable experience. Highly recommended!"</p>
+                        <div class="review-meta-bar">
+                            <div>
+                                <div class="review-author-name" id="review-author-name">azhari nzm</div>
+                                <div class="review-author-role" id="review-author-role">Verified Guest [TODO: Trip Type]</div>
+                            </div>
+                            <div style="text-align:right;">
+                                <div style="font-size:0.72rem;color:var(--clr-muted);">Guest Rating</div>
+                                <div style="font-weight:600;font-size:0.9rem;"><span id="review-rating-score">5.0/5</span> <span class="review-stars">★★★★★</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="review-slider-controls">
+                        <div class="review-next-preview">
+                            <img id="review-next-img" src="room-jacuzzi.webp" alt="Next guest highlight" loading="lazy">
+                        </div>
+                        <div class="slider-arrows">
+                            <button type="button" class="arrow-circle-btn" id="review-prev" aria-label="Previous review">←</button>
+                            <button type="button" class="arrow-circle-btn primary" id="review-next" aria-label="Next review">→</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reviews-bottom-cta">
+                    <div class="reviews-bottom-btns">
+                        <a href="/book-now" class="pill-btn pill-btn-dark">Book Your Stay →</a>
+                        <a href="https://wa.me/918015562576" target="_blank" rel="noopener" class="pill-btn pill-btn-outline">Chat on WhatsApp</a>
+                    </div>
+                    <p class="reviews-bottom-note">Real reviews from guests who stayed at Rajav Beach Resort in Cherai, Kochi.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="container"><div class="hairline-divider"></div></div>
+
+        <!-- FAQ & Contact (Preserved SEO & Working Contact Form + Map) -->
+        <section id="faq" class="faq-editorial" data-reveal>
+            <div class="container">
+                <span class="eyebrow">Information</span>
+                <h2 style="font-size:clamp(2rem,3.6vw,3rem);">Frequently Asked Questions</h2>
                 <div class="faq-grid">
                     <div class="faq-item">
-                        <h3 class="faq-question">Does Rajav Resort offer direct beach access?</h3>
-                        <p class="faq-answer">Yes, Rajav Resort provides direct beach access for all our guests. You can walk straight from our infinity pool deck onto the pristine sands of Cherai Beach without any public road crossings.</p>
+                        <h3 class="faq-question">Does Rajav Beach Resort offer direct beach access?</h3>
+                        <p class="faq-answer">Yes, Rajav Beach Resort provides direct beach access for all our guests. You can walk straight from our infinity pool deck onto the pristine sands of Cherai Beach without any public road crossings.</p>
                     </div>
-                    
                     <div class="faq-item">
                         <h3 class="faq-question">Is the infinity pool open to all guests?</h3>
                         <p class="faq-answer">Absolutely! All guests staying in our premium suites or economy rooms have full infinity pool access. The pool overlooks the Arabian Sea, offering breathtaking sunset views.</p>
                     </div>
-                    
                     <div class="faq-item">
                         <h3 class="faq-question">What are the different room categories available?</h3>
                         <p class="faq-answer">We offer a variety of luxury options, including our Signature Jacuzzi Room, Premium Beach View Room, and budget-friendly Economy Room. Each room is designed for maximum comfort and style.</p>
                     </div>
-                    
                     <div class="faq-item">
                         <h3 class="faq-question">Where is Rajav Beach Resort located near Kochi?</h3>
                         <p class="faq-answer">Rajav Beach Resort is located on the beachfront in Cherai, near Kochi. We are a premier beach resort, perfect for those looking for a peaceful getaway with direct beach access, an infinity pool, and premium service.</p>
                     </div>
-                    
                     <div class="faq-item">
                         <h3 class="faq-question">How do I book a room with a beach view?</h3>
                         <p class="faq-answer">You can easily check availability on our website. Simply select your dates and choose the Premium Beach View category to ensure you wake up to panoramic ocean views every morning.</p>
                     </div>
-                    
                     <div class="faq-item">
                         <h3 class="faq-question">Does the resort provide parking facilities?</h3>
                         <p class="faq-answer">Yes, we provide secure on-site parking for all our guests. Whether you're visiting for a day at our pool or a week-long stay, your vehicle will be safe with us.</p>
@@ -601,53 +637,54 @@
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact-section section-padding bg-light">
-            <div class="container contact-container">
-                <div class="contact-info">
-                    <span class="section-tag">Get In Touch</span>
-                    <h2 class="section-title">Contact Us</h2>
-                    <p class="section-description">Have a question or need assistance with your booking? Our dedicated team is here to help 24/7.</p>
-                    
-                    <ul class="contact-details">
-                        <li>
-                            <span class="icon">📍</span>
-                            <div>
-                                <strong>Address</strong>
-                                <p>45RH+FF7, Cherai Beach - Munambam Rd, Cherai, Kochi, Kuzhuppilly, Kerala 683514</p>
-                                <a href="https://www.google.com/maps/place/Rajav+-+Celebrity+Beach+Hub+%26+Resort/@10.1411516,76.1786666,17z/data=!3m1!4b1!4m6!3m5!1s0x3b081100683d9b2b:0x71b0f2e36ed723f9!8m2!3d10.1411516!4d76.1786666!16s%2Fg%2F11z49crhjc?entry=ttu&g_ep=EgoyMDI2MDUxMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn btn-outline btn-sm" style="margin-top: 0.8rem; padding: 0.5rem 1.2rem; font-size: 0.85rem;">Get Directions →</a>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="icon">📞</span>
-                            <div>
-                                <strong>Phone</strong>
-                                <p>
-                                    <a href="tel:+918015562576">+91 80155 62576</a><br>
-                                    <a href="tel:+917012116034">+91 70121 16034</a>
-                                </p>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="icon">✉️</span>
-                            <div>
-                                <strong>Email</strong>
-                                <p><a href="mailto:info@rajavbeachresort.com">info@rajavbeachresort.com</a></p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-                <div class="contact-form-wrapper">
+        <section id="contact" class="contact-editorial" data-reveal>
+            <div class="container">
+                <div class="contact-container">
+                    <div>
+                        <span class="eyebrow">Get In Touch</span>
+                        <h2 style="font-size:clamp(2rem,3.8vw,3.1rem);margin-bottom:0.8rem;">Contact Concierge</h2>
+                        <p style="color:var(--clr-muted);">Have a question about dates, group buyouts, or airport transfers? Our team in Cherai is ready to assist.</p>
+
+                        <ul class="contact-details">
+                            <li>
+                                <span>📍</span>
+                                <div>
+                                    <strong>Address</strong>
+                                    <p style="color:var(--clr-muted);font-size:0.9rem;">45RH+FF7, Cherai Beach - Munambam Rd, Cherai, Kochi, Kuzhuppilly, Kerala 683514</p>
+                                    <a href="https://www.google.com/maps/place/Rajav+-+Celebrity+Beach+Hub+%26+Resort/@10.1411516,76.1786666,17z/data=!3m1!4b1!4m6!3m5!1s0x3b081100683d9b2b:0x71b0f2e36ed723f9!8m2!3d10.1411516!4d76.1786666!16s%2Fg%2F11z49crhjc?entry=ttu&g_ep=EgoyMDI2MDUxMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="pill-btn pill-btn-outline" style="margin-top:0.65rem;padding:0.5rem 1rem;font-size:0.78rem;">Get Directions →</a>
+                                </div>
+                            </li>
+                            <li>
+                                <span>📞</span>
+                                <div>
+                                    <strong>Phone</strong>
+                                    <p style="color:var(--clr-muted);font-size:0.9rem;">
+                                        <a href="tel:+918015562576">+91 80155 62576</a> &middot; <a href="tel:+917012116034">+91 70121 16034</a>
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span>✉️</span>
+                                <div>
+                                    <strong>Email</strong>
+                                    <p style="color:var(--clr-muted);font-size:0.9rem;"><a href="mailto:info@rajavbeachresort.com">info@rajavbeachresort.com</a></p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
                     <form class="contact-form" id="contactForm" novalidate>
-                        <div class="form-group">
-                            <label for="name">Full Name</label>
-                            <input type="text" id="name" name="name" required aria-required="true">
-                            <span class="error-msg" aria-live="polite"></span>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" name="email" required aria-required="true">
-                            <span class="error-msg" aria-live="polite"></span>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required aria-required="true">
+                                <span class="error-msg" aria-live="polite"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required aria-required="true">
+                                <span class="error-msg" aria-live="polite"></span>
+                            </div>
                         </div>
                         <div class="form-group">
                             <label for="subject">Subject</label>
@@ -656,107 +693,161 @@
                         </div>
                         <div class="form-group">
                             <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                            <textarea id="message" name="message" rows="4" required aria-required="true"></textarea>
                             <span class="error-msg" aria-live="polite"></span>
                         </div>
-                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                        <button type="submit" class="pill-btn pill-btn-dark btn-block">Send Message</button>
                     </form>
+                </div>
+
+                <div class="map-wrapper">
+                    <iframe title="Google Maps Location of Rajav Resort" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3927.878704201889!2d76.1764779!3d10.1411516!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b081100683d9b2b%3A0x71b0f2e36ed723f9!2sRajav%20-%20Celebrity%20Beach%20Hub%20%26%20Resort!5e0!3m2!1sen!2sin!4v1715582300000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>
             </div>
         </section>
 
-        <!-- Map Section -->
-        <section id="location" class="map-section section-padding" style="position: relative; padding-bottom: 0;">
-            <div class="container" style="position: relative;">
-                <div class="section-header text-center">
-                    <span class="section-tag">Location</span>
-                    <h2 class="section-title">Visit Our Paradise</h2>
-                </div>
+        <!-- ====================================================================
+             SECTION 7: Find Your Perfect Stay (Dark Band + Floating Cream Card)
+             ==================================================================== -->
+        <section id="booking" class="stay-finder-section">
+            <div class="stay-finder-header">
+                <h2>Find Your Perfect Stay</h2>
+                <p>Reserve directly with Rajav Beach Resort for our best rates, live date availability, and instant WhatsApp confirmation.</p>
             </div>
-            
-            <div class="map-wrapper" style="position: relative; height: 500px; margin-top: 2rem; overflow: hidden; border-radius: var(--radius-lg); margin: 2rem var(--space-sm) 0; box-shadow: var(--shadow-lg);">
-                <iframe 
-                    title="Google Maps Location of Rajav Resort"
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3927.878704201889!2d76.1764779!3d10.1411516!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b081100683d9b2b%3A0x71b0f2e36ed723f9!2sRajav%20-%20Celebrity%20Beach%20Hub%20%26%20Resort!5e0!3m2!1sen!2sin!4v1715582300000!5m2!1sen!2sin" 
-                    width="100%" 
-                    height="100%" 
-                    style="border:0; filter: contrast(1.1) brightness(0.9);" 
-                    allowfullscreen="" 
-                    loading="lazy" 
-                    referrerpolicy="no-referrer-when-downgrade">
-                </iframe>
-                
-                <!-- Modern Map Overlay Card -->
-                <div class="map-overlay-card" style="position: absolute; top: 30px; left: 30px; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); padding: 2rem; border-radius: var(--radius-md); box-shadow: var(--shadow-lg); max-width: 320px; z-index: 10; border-left: 5px solid var(--clr-primary);">
-                    <h3 style="margin-bottom: 0.5rem; font-size: 1.4rem; color: var(--clr-primary);">Rajav Beach Resort</h3>
-                    <p style="font-size: 0.9rem; color: var(--clr-text-muted); margin-bottom: 1.5rem; line-height: 1.4;">Cherai Beach, near Kochi, Kerala 683514, India. Experience the ultimate beachfront getaway.</p>
-                    <a href="https://www.google.com/maps/dir//Rajav+-+Celebrity+Beach+Hub+%26+Resort/@10.1411516,76.1786666,17z/" target="_blank" class="btn btn-primary" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
-                        <span>Get Directions</span>
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
-                    </a>
+
+            <div class="stay-finder-stage">
+                <img src="gallery-5.webp?v=1" alt="Rajav Beach Resort Cherai coastal suite" class="stay-finder-bg" loading="lazy">
+                <div class="container">
+                    <div class="stay-booking-card">
+                        <h3>Plan Your Stay</h3>
+                        <p>Select your dates and room category to check availability via WhatsApp.</p>
+
+                        <form id="mainBookingForm" novalidate>
+                            <div class="pill-field-stack">
+                                <div class="pill-field-row">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                                    <div class="pill-field-inner">
+                                        <label for="check-in">Check-in</label>
+                                        <input type="date" id="check-in" name="check-in" placeholder="Select Check-in" required aria-required="true">
+                                        <span class="error-msg" aria-live="polite"></span>
+                                    </div>
+                                </div>
+
+                                <div class="pill-field-row">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                                    <div class="pill-field-inner">
+                                        <label for="check-out">Check-out</label>
+                                        <input type="date" id="check-out" name="check-out" placeholder="Select Check-out" required aria-required="true">
+                                        <span class="error-msg" aria-live="polite"></span>
+                                    </div>
+                                </div>
+
+                                <div class="pill-field-row">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                                    <div class="pill-field-inner">
+                                        <label for="guests">Guests</label>
+                                        <select id="guests" name="guests" required aria-required="true">
+                                            <option value="" disabled selected>Select Guests</option>
+                                            <option value="1">1 Adult</option>
+                                            <option value="2">2 Adults</option>
+                                            <option value="3">2 Adults, 1 Child</option>
+                                            <option value="4">2 Adults, 2 Children</option>
+                                        </select>
+                                        <span class="error-msg" aria-live="polite"></span>
+                                    </div>
+                                </div>
+
+                                <div class="pill-field-row">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7v11m0-4h18m0 4v-8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2"/></svg>
+                                    <div class="pill-field-inner">
+                                        <label for="room-type">Room Type</label>
+                                        <select id="room-type" name="room-type" required aria-required="true">
+                                            <option value="" disabled selected>Select Room</option>
+                                            <option value="jacuzzi">Premium Jacuzzi Bathtub Room</option>
+                                            <option value="beach-view">Premium Beach View Room</option>
+                                            <option value="medium-balcony">Medium Balcony Room</option>
+                                            <option value="economy">Economy Room</option>
+                                            <option value="entire-resort">Entire Resort Booking</option>
+                                        </select>
+                                        <span class="error-msg" aria-live="polite"></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="pill-btn pill-btn-dark btn-block btn-large">Confirm Book</button>
+                        </form>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
+    <!-- ====================================================================
+         SECTION 8: Footer + Giant "rajav" Wordmark
+         ==================================================================== -->
     <footer class="site-footer">
         <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col brand-col">
-                    <a href="#" class="footer-logo">
-                        <svg class="brand-icon" width="28" height="28" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M12 2v20"/><path d="m4.93 4.93 14.14 14.14"/><path d="m19.07 4.93-14.14 14.14"/></svg>
-                        Rajav Resort
+            <div class="footer-top-grid">
+                <div>
+                    <a href="#home" class="footer-logo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M12 2v20"/><path d="m4.93 4.93 14.14 14.14"/><path d="m19.07 4.93-14.14 14.14"/></svg>
+                        <span>Rajav Beach Resort</span>
                     </a>
-                    <p class="footer-desc">Experience the pinnacle of coastal luxury. A perfect blend of natural beauty, refined elegance, and impeccable service.</p>
+                    <p class="footer-desc">Beachfront rooms, private jacuzzi suites, and an oceanfront infinity pool on Cherai Beach, Kochi.</p>
                     <div class="social-links">
                         <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
                         </a>
                         <a href="https://www.instagram.com/rajavbeachresort" target="_blank" rel="noopener" aria-label="Instagram">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
                         </a>
                         <a href="https://wa.me/918015562576" target="_blank" rel="noopener" aria-label="WhatsApp">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
                         </a>
                     </div>
                 </div>
-                <div class="footer-col">
-                    <h3 class="footer-heading">Quick Links</h3>
+
+                <div>
+                    <h3 class="footer-heading">Explore</h3>
                     <ul class="footer-links">
-                        <li><a href="#about">Our Story</a></li>
-                        <li><a href="/rooms">Accommodations</a></li>
-                        <li><a href="#amenities">Amenities & Spa</a></li>
+                        <li><a href="/rooms">Rooms &amp; Suites</a></li>
+                        <li><a href="/jacuzzi-room">Jacuzzi Suite</a></li>
+                        <li><a href="/entire-resort-booking">Entire Resort Buyout</a></li>
+                        <li><a href="#amenities">Experiences</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
                     </ul>
                 </div>
-                <div class="footer-col">
+
+                <div>
                     <h3 class="footer-heading">Support</h3>
                     <ul class="footer-links">
-                        <li><a href="#">Contact Us</a></li>
-                        <li><a href="#">FAQ</a></li>
-                        <li><a href="#">Booking Terms</a></li>
-                        <li><a href="#">Cancellation Policy</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="/book-now">Complete Booking</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="tel:+918015562576">+91 80155 62576</a></li>
                     </ul>
                 </div>
-                <div class="footer-col newsletter-col">
+
+                <div>
                     <h3 class="footer-heading">Newsletter</h3>
-                    <p>Subscribe for exclusive offers and coastal inspiration.</p>
-                    <form class="newsletter-form" id="newsletterForm" novalidate>
-                        <input type="text" id="newsletter-name" name="name" placeholder="Your name" required aria-label="Name for newsletter" style="margin-bottom: 0.6rem;">
-                        <input type="email" id="newsletter-email" name="email" placeholder="Your email address" required aria-label="Email for newsletter">
-                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    <p style="font-size:0.84rem;color:var(--clr-muted-light);">Receive seasonal Cherai packages and direct booking offers.</p>
+                    <form class="newsletter-pill-form" id="newsletterForm" novalidate>
+                        <input type="email" id="newsletter-email" name="email" placeholder="your@email.com" required aria-label="Email for newsletter">
+                        <button type="submit" class="newsletter-pill-submit" aria-label="Subscribe">↗</button>
                     </form>
-                    <div id="newsletter-success" style="display:none; margin-top:0.8rem; padding:0.8rem; background:rgba(212,175,55,0.15); border-radius:8px; border:1px solid var(--clr-accent); color:var(--clr-accent); font-size:0.85rem;">
+                    <div id="newsletter-success" style="display:none;margin-top:0.75rem;font-size:0.82rem;color:var(--clr-cream);">
                         ✅ Thank you! A confirmation has been sent to your email.
                     </div>
                 </div>
             </div>
+
+            <div class="giant-wordmark" aria-hidden="true">rajav beach resort</div>
+
             <div class="footer-bottom">
-                <p>&copy; 2026 Rajav Resort. All rights reserved.</p>
+                <p>&copy; 2026 Rajav Beach Resort, Cherai. All rights reserved.</p>
                 <div class="footer-bottom-links">
-                    <a href="#">Terms of Service</a>
                     <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
                 </div>
             </div>
         </div>
@@ -774,17 +865,17 @@
                 <p>We're sorry, but all rooms are currently reserved for your selected dates. Please try selecting a different date range or contact our team for assistance.</p>
             </div>
             <div class="modal-footer">
-                <button class="btn btn-primary modal-btn-close">Select Different Dates</button>
-                <a href="#contact" class="btn btn-outline modal-btn-contact">Contact Concierge</a>
+                <button class="pill-btn pill-btn-dark modal-btn-close">Select Different Dates</button>
+                <a href="#contact" class="pill-btn pill-btn-outline modal-btn-contact">Contact Concierge</a>
             </div>
         </div>
     </div>
 
     <!-- Scripts -->
-    <script src="script.js?v=8" defer></script>
+    <script src="script.js?v=10" defer></script>
     <!-- Floating WhatsApp Button -->
     <a href="https://wa.me/918015562576" class="floating-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="35" height="35"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor" width="30" height="30"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
     </a>
 </body>
 </html>
