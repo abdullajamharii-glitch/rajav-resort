@@ -2102,57 +2102,13 @@ button, input, select, textarea {
     }
 
     .hero-visual-stage {
-        min-height: 400px;
+        min-height: 360px;
         margin-top: -3.5rem;
-        padding: 9rem 0 1.25rem;
+        padding: 0;
     }
 
-    .hero-search-glass {
-        padding: 0.95rem 1rem;
-    }
-
-    .search-bar-top {
-        padding-bottom: 0.55rem;
-        margin-bottom: 0.65rem;
-    }
-
-    .search-bar-heading h2 {
-        font-size: 1.1rem;
-        margin-bottom: 0;
-    }
-
-    .search-bar-heading p,
-    .search-category-pills,
-    .search-fields-row .search-field:first-child {
+    .hero-search-wrapper {
         display: none;
-    }
-
-    .search-fields-row {
-        grid-template-columns: 1fr 1fr;
-        gap: 0.55rem 0.75rem;
-        margin-bottom: 0.8rem;
-    }
-
-    .search-field {
-        border-right: none;
-        border-bottom: 1px solid var(--clr-divider-light);
-        padding-right: 0;
-        padding-bottom: 0.45rem;
-    }
-
-    .search-field:nth-last-child(-n+2) {
-        border-bottom: none;
-        padding-bottom: 0;
-    }
-
-    .search-input-wrap input,
-    .search-input-wrap select {
-        font-size: 0.8rem;
-    }
-
-    .search-submit-btn {
-        padding: 0.72rem 1rem;
-        font-size: 0.84rem;
     }
 
     .collage-grid,
