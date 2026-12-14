@@ -2102,13 +2102,17 @@ button, input, select, textarea {
     }
 
     .hero-visual-stage {
-        min-height: 400px;
+        min-height: 440px;
         margin-top: -3.5rem;
-        padding: 9rem 0 1.25rem;
+        padding: 11rem 0 1.25rem;
     }
 
     .hero-search-glass {
         padding: 0.95rem 1rem;
+        background: rgba(39, 28, 20, 0.28);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-color: rgba(254, 244, 221, 0.32);
     }
 
     .search-bar-top {
