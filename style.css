@@ -2045,9 +2045,20 @@ button, input, select, textarea {
         display: flex;
     }
 
+    .site-header,
+    .site-header.scrolled {
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+        background-color: rgba(254, 244, 221, 0.98);
+    }
+
     .primary-nav {
         position: fixed;
-        inset: 0;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        height: 100dvh;
         background-color: var(--clr-cream);
         flex-direction: column;
         justify-content: center;
@@ -2055,6 +2066,7 @@ button, input, select, textarea {
         transform: translateX(100%);
         transition: transform var(--transition-normal);
         z-index: 1001;
+        overflow-y: auto;
     }
 
     .primary-nav.active {

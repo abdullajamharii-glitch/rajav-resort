@@ -172,7 +172,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         mobileMenuToggle.addEventListener('click', toggleMenu);
 
-        navLinks.forEach(link => {
+        primaryNav.querySelectorAll('a').forEach(link => {
             link.addEventListener('click', () => {
                 if (primaryNav.classList.contains('active')) toggleMenu();
             });
