@@ -313,12 +313,13 @@ document.addEventListener('DOMContentLoaded', () => {
 - Guests: ${guests}`;
 
                     const whatsappUrl = "https://wa.me/918015562576?text=" + encodeURIComponent(text);
-                    
-                    setTimeout(() => {
-                        window.open(whatsappUrl, '_blank');
-                        btn.textContent = originalText;
-                        btn.disabled = false;
-                    }, 500);
+
+                    const win = window.open(whatsappUrl, '_blank', 'noopener');
+                    if (!win) {
+                        window.location.href = whatsappUrl;
+                    }
+                    btn.textContent = originalText;
+                    btn.disabled = false;
                 } else {
                     // Real submission for contact/newsletter to Google Sheets
                     const formData = new FormData(form);

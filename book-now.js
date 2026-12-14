@@ -294,12 +294,13 @@ document.addEventListener('DOMContentLoaded', () => {
 - Guests: ${guests}`;
 
             const whatsappUrl = "https://wa.me/918015562576?text=" + encodeURIComponent(text);
-            
-            setTimeout(() => {
-                window.open(whatsappUrl, '_blank');
-                submitBtn.textContent = origText;
-                submitBtn.disabled    = false;
-            }, 500);
+
+            const win = window.open(whatsappUrl, '_blank', 'noopener');
+            if (!win) {
+                window.location.href = whatsappUrl;
+            }
+            submitBtn.textContent = origText;
+            submitBtn.disabled    = false;
         });
     }
 
