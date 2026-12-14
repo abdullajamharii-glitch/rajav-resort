@@ -2312,6 +2312,9 @@ body.rooms-page .hero-title {
         flex-direction: row;
         justify-content: flex-end;
         padding: 0;
+        width: auto;
+        height: auto;
+        overflow-y: visible;
     }
 }
 
