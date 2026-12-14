@@ -98,9 +98,8 @@
         .rooms-hero-overlay {
             position: absolute;
             inset: 0;
-            background: linear-gradient(180deg, rgba(0, 26, 51, 0.8) 0%, rgba(0, 10, 25, 0.95) 100%);
+            background: linear-gradient(180deg, rgba(39, 28, 20, 0.52) 0%, rgba(39, 28, 20, 0.86) 100%);
             z-index: 1;
-            backdrop-filter: brightness(0.9);
         }
         .rooms-hero-content {
             position: relative;
@@ -164,18 +163,18 @@
         }
         .room-price-tag {
             position: absolute;
-            top: 20px;
-            right: 20px;
-            background: rgba(0, 26, 51, 0.95);
-            backdrop-filter: blur(5px);
-            color: var(--clr-white);
-            padding: 0.6rem 1.4rem;
-            border-radius: var(--radius-full);
-            font-family: var(--font-heading);
-            font-size: 1.25rem;
-            border: 1px solid var(--clr-secondary);
+            bottom: 18px;
+            left: 18px;
+            background: rgba(39, 28, 20, 0.92);
+            backdrop-filter: blur(8px);
+            color: var(--clr-cream);
+            padding: 0.5rem 1.15rem;
+            border-radius: var(--radius-pill);
+            font-family: var(--font-body);
+            font-size: 0.92rem;
+            border: 1px solid rgba(254, 244, 221, 0.22);
             font-weight: 600;
-            box-shadow: var(--shadow-sm);
+            box-shadow: var(--shadow-soft);
         }
         
         .room-details-wrap {
@@ -205,14 +204,12 @@
             margin-top: 0.4rem;
         }
         .room-text {
-            color: var(--clr-text-muted);
+            color: var(--clr-muted);
             margin-bottom: 1.5rem;
-            font-size: 1.05rem;
-            line-height: 1.8;
-            border-left: 2px solid var(--clr-secondary);
+            font-size: 1rem;
+            line-height: 1.75;
+            border-left: 2px solid var(--clr-dark);
             padding-left: 1.2rem;
-            font-style: italic;
-            letter-spacing: 0.1px;
         }
         
         /* Specs Table */
@@ -222,9 +219,9 @@
             margin-bottom: 1.5rem;
         }
         .room-specs td {
-            padding: 0.6rem 0;
-            border-bottom: 1px solid #eef2f7;
-            font-size: 0.95rem;
+            padding: 0.65rem 0;
+            border-bottom: 1px solid var(--clr-divider);
+            font-size: 0.92rem;
         }
         .room-specs td:first-child {
             color: var(--clr-text-muted);
@@ -266,9 +263,9 @@
         
         /* Honeymoon Callout Banner */
         .honeymoon-banner {
-            background: linear-gradient(135deg, #001a33 0%, #003366 100%);
-            color: var(--clr-white);
-            padding: var(--space-xl) 0;
+            background: var(--clr-dark);
+            color: var(--clr-cream);
+            padding: var(--space-xl) 2rem;
             position: relative;
             overflow: hidden;
             border-radius: var(--radius-lg);
@@ -309,16 +306,16 @@
             margin: 3rem auto 0;
         }
         .faq-accordion-item {
-            background: #fff;
-            border: 1px solid #eef2f7;
+            background: var(--clr-cream-soft);
+            border: 1px solid var(--clr-divider);
             border-radius: var(--radius-md);
             margin-bottom: 1rem;
             overflow: hidden;
             transition: var(--transition-fast);
         }
         .faq-accordion-item:hover {
-            box-shadow: var(--shadow-sm);
-            border-color: rgba(0, 102, 204, 0.15);
+            box-shadow: var(--shadow-soft);
+            border-color: var(--clr-dark);
         }
         .faq-header {
             padding: 1.2rem 1.5rem;
@@ -327,7 +324,7 @@
             align-items: center;
             cursor: pointer;
             user-select: none;
-            background: #fff;
+            background: var(--clr-cream-soft);
         }
         .faq-question-text {
             font-family: var(--font-body);
@@ -542,11 +539,13 @@
                     <li><a href="/#home">Home</a></li>
                     <li><a href="/#about">About</a></li>
                     <li><a href="/rooms" class="active">Rooms</a></li>
-                    <li><a href="/#amenities">Amenities</a></li>
+                    <li><a href="/#facilities">Facilities</a></li>
                     <li><a href="/#gallery">Gallery</a></li>
-                    <li><a href="/#contact">Contact</a></li>
                 </ul>
-                <a href="/book-now" class="btn btn-primary nav-cta">Book Your Stay</a>
+                <div class="header-actions">
+                    <a href="/#contact" class="pill-btn pill-btn-outline">Enquire</a>
+                    <a href="/book-now" class="pill-btn pill-btn-dark">Book Now</a>
+                </div>
             </nav>
         </div>
     </header>
@@ -605,8 +604,8 @@
                         </ul>
 
                         <div class="room-actions-group" style="display: flex; gap: 1rem; flex-wrap: wrap;">
-                            <a href="/book-now?roomType=Premium+Jacuzzi+Bathtub+Room" class="btn btn-secondary room-row-btn" style="flex: 1; text-align: center; margin-bottom: 0;">Book Jacuzzi Suite</a>
-                            <a href="/jacuzzi-room" class="btn btn-outline room-row-btn" style="flex: 1; text-align: center; border: 2px solid var(--clr-secondary); color: var(--clr-secondary); background: transparent; margin-bottom: 0;">View Room Details</a>
+                            <a href="/book-now?roomType=Premium+Jacuzzi+Bathtub+Room" class="pill-btn pill-btn-dark" style="flex: 1;">Book Jacuzzi Suite</a>
+                            <a href="/jacuzzi-room" class="pill-btn pill-btn-outline" style="flex: 1;">View Room Details</a>
                         </div>
                     </div>
                 </div>
@@ -657,7 +656,7 @@
                         <span class="room-seo-tag" style="color: var(--clr-secondary-text); font-size: 0.9rem;">Perfect for Couples & Celebrations</span>
                         <h2 class="honeymoon-title">Romantic Honeymoon Packages near Cherai Beach</h2>
                         <p class="honeymoon-desc">Celebrate your love at the most romantic beach resort in Kerala. Our couples' beach getaways feature floral room setups, private beachfront candle-lit dinners, and premium suite upgrades. Let us make your anniversary or honeymoon stay at Rajav Beach Resort completely unforgettable.</p>
-                        <a href="/#contact" class="btn btn-secondary" style="font-weight:700;">Enquire For Packages</a>
+                        <a href="/#contact" class="pill-btn pill-btn-cream">Enquire For Packages</a>
                     </div>
                 </div>
 
@@ -777,8 +776,8 @@
                         </ul>
 
                         <div class="room-actions-group" style="display: flex; gap: 1rem; flex-wrap: wrap;">
-                            <a href="/book-now?roomType=Entire+Resort+Booking" class="btn btn-secondary room-row-btn" style="flex: 1; text-align: center; background: linear-gradient(135deg, #d4af37, #aa7c11); margin-bottom: 0;">Book Entire Resort</a>
-                            <a href="/entire-resort-booking" class="btn btn-outline room-row-btn" style="flex: 1; text-align: center; border: 2px solid #aa7c11; color: #aa7c11; background: transparent; margin-bottom: 0;">View Details & Features</a>
+                            <a href="/book-now?roomType=Entire+Resort+Booking" class="pill-btn pill-btn-dark" style="flex: 1;">Book Entire Resort</a>
+                            <a href="/entire-resort-booking" class="pill-btn pill-btn-outline" style="flex: 1;">View Details &amp; Features</a>
                         </div>
                     </div>
                 </div>
@@ -852,64 +851,70 @@
         </section>
     </main>
 
-    <!-- Footer (Standardized across the website) -->
+    <!-- Footer -->
     <footer class="site-footer">
         <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col brand-col">
+            <div class="footer-top-grid">
+                <div>
                     <a href="/" class="footer-logo">
-                        <svg class="brand-icon" width="28" height="28" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M12 2v20"/><path d="m4.93 4.93 14.14 14.14"/><path d="m19.07 4.93-14.14 14.14"/></svg>
-                        Rajav Beach Resort
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M12 2v20"/><path d="m4.93 4.93 14.14 14.14"/><path d="m19.07 4.93-14.14 14.14"/></svg>
+                        <span>Rajav Beach Resort</span>
                     </a>
-                    <p class="footer-desc">Experience the pinnacle of coastal luxury. A perfect blend of natural beauty, refined elegance, and impeccable service.</p>
+                    <p class="footer-desc">Beachfront rooms, private jacuzzi suites, and an oceanfront infinity pool on Cherai Beach, Kochi.</p>
                     <div class="social-links">
                         <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
                         </a>
                         <a href="https://www.instagram.com/rajavbeachresort" target="_blank" rel="noopener" aria-label="Instagram">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
                         </a>
                         <a href="https://wa.me/918015562576" target="_blank" rel="noopener" aria-label="WhatsApp">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
                         </a>
                     </div>
                 </div>
-                <div class="footer-col">
-                    <h3 class="footer-heading">Quick Links</h3>
+
+                <div>
+                    <h3 class="footer-heading">Explore</h3>
                     <ul class="footer-links">
-                        <li><a href="/#about">Our Story</a></li>
-                        <li><a href="/rooms">Accommodations</a></li>
-                        <li><a href="/#amenities">Amenities & Spa</a></li>
+                        <li><a href="/rooms">Rooms &amp; Suites</a></li>
+                        <li><a href="/jacuzzi-room">Jacuzzi Suite</a></li>
+                        <li><a href="/entire-resort-booking">Entire Resort Buyout</a></li>
+                        <li><a href="/#facilities">Facilities</a></li>
+                        <li><a href="/#gallery">Gallery</a></li>
                     </ul>
                 </div>
-                <div class="footer-col">
+
+                <div>
                     <h3 class="footer-heading">Support</h3>
                     <ul class="footer-links">
+                        <li><a href="/book-now">Complete Booking</a></li>
                         <li><a href="/#contact">Contact Us</a></li>
                         <li><a href="/#faq">FAQ</a></li>
-                        <li><a href="#">Booking Terms</a></li>
-                        <li><a href="#">Cancellation Policy</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="tel:+918015562576">+91 80155 62576</a></li>
                     </ul>
                 </div>
-                <div class="footer-col newsletter-col">
+
+                <div>
                     <h3 class="footer-heading">Newsletter</h3>
-                    <p>Subscribe for exclusive offers and coastal inspiration.</p>
-                    <form class="newsletter-form" id="newsletterForm" novalidate>
-                        <input type="text" id="newsletter-name" name="name" placeholder="Your name" required aria-label="Name for newsletter" style="margin-bottom: 0.6rem;">
-                        <input type="email" id="newsletter-email" name="email" placeholder="Your email address" required aria-label="Email for newsletter">
-                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    <p style="font-size:0.84rem;color:var(--clr-muted-light);">Receive seasonal Cherai packages and direct booking offers.</p>
+                    <form class="newsletter-pill-form" id="newsletterForm" novalidate>
+                        <input type="email" id="newsletter-email" name="email" placeholder="your@email.com" required aria-label="Email for newsletter">
+                        <button type="submit" class="newsletter-pill-submit" aria-label="Subscribe">↗</button>
                     </form>
-                    <div id="newsletter-success" style="display:none; margin-top:0.8rem; padding:0.8rem; background:rgba(212,175,55,0.15); border-radius:8px; border:1px solid var(--clr-accent); color:var(--clr-accent); font-size:0.85rem;">
+                    <div id="newsletter-success" style="display:none;margin-top:0.75rem;font-size:0.82rem;color:var(--clr-cream);">
                         ✅ Thank you! A confirmation has been sent to your email.
                     </div>
                 </div>
             </div>
+
+            <div class="giant-wordmark" aria-hidden="true">rajav beach resort</div>
+
             <div class="footer-bottom">
-                <p>&copy; 2026 Rajav Beach Resort. All rights reserved.</p>
+                <p>&copy; 2026 Rajav Beach Resort, Cherai. All rights reserved.</p>
                 <div class="footer-bottom-links">
-                    <a href="#">Terms of Service</a>
                     <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
                 </div>
             </div>
         </div>
