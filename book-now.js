@@ -10,10 +10,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyWNr2c4swsLv5hG9HbhFK0krRNdqWO1n5S5W4QD-6oaxX158Qo4a9O7UUdKghnwqXx/exec';
 
     const ROOM_PRICES = {
-        'Premium Jacuzzi Bathtub Room': 12000,
-        'Premium Beach View Room':      10000,
-        'Medium Balcony Room':           5000,
-        'Economy Room':                  3000,
+        'Premium Jacuzzi Bathtub Room': 18000,
+        'Premium Beach View Room':      15000,
+        'Medium Balcony Room':           8000,
+        'Economy Room':                  6500,
         'Entire Resort Booking':        50000
     };
 
