@@ -575,7 +575,7 @@ document.addEventListener('DOMContentLoaded', () => {
         {
             initials: 'AN',
             name: 'azhari nzm',
-            role: 'Verified Guest [TODO: Trip Type]',
+            role: 'Verified Google Review',
             rating: '5.0/5',
             quote: '"Had a wonderful stay at this beach resort! The room was very clean, comfortable, and well maintained with a beautiful atmosphere. The staff service was excellent — everyone was friendly, helpful, and professional throughout our stay. One of the best parts of the stay was the beautiful swimming pool facing the sea. Relaxing in the pool while enjoying the beach view was an unforgettable experience. Highly recommended!"',
             photo: 'gallery-1.webp?v=3',
@@ -584,7 +584,7 @@ document.addEventListener('DOMContentLoaded', () => {
         {
             initials: 'HA',
             name: 'HAFIZ AZHARI',
-            role: 'Verified Guest [TODO: Trip Type]',
+            role: 'Verified Google Review',
             rating: '5.0/5',
             quote: '"Absolutely loved this beach resort! The rooms were clean, comfortable, and beautifully maintained. The service was excellent — the staff were very friendly, polite, and always ready to help. The location is simply amazing, right by the beach with stunning ocean views. One of the best parts of the stay was the beautiful swimming pool facing the sea. The atmosphere was peaceful and perfect for a relaxing getaway. Highly recommended"',
             photo: 'room-jacuzzi.webp',
@@ -593,7 +593,7 @@ document.addEventListener('DOMContentLoaded', () => {
         {
             initials: 'AK',
             name: 'Amith Kanniyil',
-            role: 'Verified Guest [TODO: Trip Type]',
+            role: 'Verified Google Review',
             rating: '5.0/5',
             quote: '"Excellent beachside location in Cherai. Relaxing atmosphere with modern amenities. Highly rated by guests for service and views."',
             photo: 'room-beach-view.webp',
